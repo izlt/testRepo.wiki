@@ -1,5 +1,4 @@
-1. Downloading version 2
-
+1. Download version 2
 https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
 
 2. I used Mac so I used this link for a reference: https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-mac.html
@@ -7,7 +6,6 @@ https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
 once done with downloading it then check if AWS CLI is installed:
 
 $ which aws
-
 $ aws --version
 
 3. add credentials
