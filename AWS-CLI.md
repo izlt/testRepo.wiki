@@ -13,8 +13,8 @@ $ aws --version
 3. add credentials
 
 $ aws configure --profile **USERNAME**
-AWS Access Key ID [None]: AKIA2775Z6VWFCNYUY2X
-AWS Secret Access Key [None]: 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
+AWS Access Key ID [None]: ...CNYUY2X
+AWS Secret Access Key [None]: .....WXewfnqa2b
 
 Default region name [None]: us-east-1
 
