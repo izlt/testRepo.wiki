@@ -1,3 +1,5 @@
+Reference: https://www.youtube.com/watch?v=sIx7MO4rcCU
+
 0. Ensure to check VPC, Network ACLs, Subnets, etc
   - in case of doing this from the AWS provided by LinuxAcademy, the Security Group had an inbound rule only set its source to the VPC, add the rule to set its source also to 0.0.0.0/0
 
