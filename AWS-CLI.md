@@ -51,7 +51,7 @@ $ aws ec2 authorize-security-group-ingress --group-id **groupID** --protocol tcp
 
 7.4 run the instance
 
-$ aws ec2 run-instances --image-id **Image ID** --count ** # of instances ## --instance-type ** AMI instance type** --key-name **Available from Key Pair, Key Pair Name** --security-group-ids **sg-########** --subnet-id **subnet ID** 
+$ aws ec2 run-instances --image-id ** AMI ID ** --count ** # of instances ## --instance-type ** AMI instance type** --key-name **Available from Key Pair, Key Pair Name** --security-group-ids **sg-########** --subnet-id **subnet ID** 
 
 8. SSH into the image
 chmod 400 **Key pair** 
