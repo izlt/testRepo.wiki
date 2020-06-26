@@ -15,6 +15,7 @@ $ aws --version
 $ aws configure --profile **USERNAME**
 AWS Access Key ID [None]: AKIA2775Z6VWFCNYUY2X
 AWS Secret Access Key [None]: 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
+
 Default region name [None]: us-east-1
 Default output format [None]: json
 
