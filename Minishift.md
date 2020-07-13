@@ -4,21 +4,21 @@ Official Website: https://www.okd.io/minishift/
 Because I use Mac, First install xhyve then:
 
 # Frequently used terms
-Image − Kubernetes (Docker) images are the key building blocks of Containerized Infrastructure. As of now, Kubernetes only supports Docker images. Each container in a pod has its Docker image running inside it. When configuring a pod, the image property in the configuration file has the same syntax as the Docker command.
+**Image** − Kubernetes (Docker) images are the key building blocks of Containerized Infrastructure. As of now, Kubernetes only supports Docker images. Each container in a pod has its Docker image running inside it. When configuring a pod, the image property in the configuration file has the same syntax as the Docker command.
 
-Project − They can be defined as the renamed version of the domain which was present in the earlier version of OpenShift V2.
+**Project** − They can be defined as the renamed version of the domain which was present in the earlier version of OpenShift V2.
 
-Container − They are the ones which are created after the image is deployed on a Kubernetes cluster node.
+**Container** − They are the ones which are created after the image is deployed on a Kubernetes cluster node.
 
-Namespaces - A Kubernetes namespace provides a mechanism to scope resources in a cluster. In OpenShift Container Platform, a **Project** is a Kubernetes namespace with additional annotations
+**Namespaces** - A Kubernetes namespace provides a mechanism to scope resources in a cluster. In OpenShift Container Platform, a _Project_ is a Kubernetes namespace with additional annotations
 Namespaces provide a unique scope for
 * Named resources to avoid basic naming collisions
 * Delegated management authority to trusted users
 * The ability to limit community resource consumption. 
 
-Node − A node is a working machine in Kubernetes cluster, which is also known as minion for master. They are working units which can a physical, VM, or a cloud instance.
+**Node** − A node is a working machine in Kubernetes cluster, which is also known as minion for master. They are working units which can a physical, VM, or a cloud instance.
 
-Pod − A pod is a collection of containers and its storage inside a node of a Kubernetes cluster. It is possible to create a pod with multiple containers inside it. For example, keeping the database container and web server container inside the pod.
+**Pod** − A pod is a collection of containers and its storage inside a node of a Kubernetes cluster. It is possible to create a pod with multiple containers inside it. For example, keeping the database container and web server container inside the pod.
 
 # install hyperkit
 $ brew reinstall hyperkit
