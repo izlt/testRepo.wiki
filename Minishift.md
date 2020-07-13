@@ -14,16 +14,12 @@ Because I use Mac, First install xhyve then:
 > Name: a unique identifier for the project and is most visible when using the CLI tools for API. Maximum 63 characters
 
 > displayName: an optional variable, how the project is displayed in the web console
-
 > description: more detailed description 
 
 * Each Project scopes its own set of:
 > Objects: Pods, Services, Replications controllers, etc.
-
 > Policies: Rules for which users can or cannot perform actions on objects
-
 > Constraints: Quotas for each kind of object that can be limited
-
 > Service accounts: Services accounts act automatically with designated access to objects in the projects
 
 **Container** − They are the ones which are created after the image is deployed on a Kubernetes cluster node.
