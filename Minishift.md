@@ -7,6 +7,7 @@ Because I use Mac, First install xhyve then:
 **Image** − Kubernetes (Docker) images are the key building blocks of Containerized Infrastructure. As of now, Kubernetes only supports Docker images. Each container in a pod has its Docker image running inside it. When configuring a pod, the image property in the configuration file has the same syntax as the Docker command.
 
 **Project** − They can be defined as the renamed version of the domain which was present in the earlier version of OpenShift V2.
+Link: https://docs.openshift.com/container-platform/3.11/dev_guide/projects.html
 * Is a Kubernetes namespace with additional annotations
 * Is the central vehicle by which access to resources for regular users is managed
 * Allows a community of users to organize and manage their content in isolation from other communities.
