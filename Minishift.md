@@ -11,8 +11,10 @@ Project − They can be defined as the renamed version of the domain which was p
 Container − They are the ones which are created after the image is deployed on a Kubernetes cluster node.
 
 Namespaces - A Kubernetes namespace provides a mechanism to scope resources in a cluster. In OpenShift Container Platform, a **Project** is a Kubernetes namespace with additional annotations
-* 1
-**  1
+Namespaces provide a unique scope for
+* Named resources to avoid basic naming collisions
+* Delegated management authority to trusted users
+* The ability to limit community resource consumption. 
 
 Node − A node is a working machine in Kubernetes cluster, which is also known as minion for master. They are working units which can a physical, VM, or a cloud instance.
 
