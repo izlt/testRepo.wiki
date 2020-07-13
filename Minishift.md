@@ -7,7 +7,12 @@ Because I use Mac, First install xhyve then:
 Image − Kubernetes (Docker) images are the key building blocks of Containerized Infrastructure. As of now, Kubernetes only supports Docker images. Each container in a pod has its Docker image running inside it. When configuring a pod, the image property in the configuration file has the same syntax as the Docker command.
 
 Project − They can be defined as the renamed version of the domain which was present in the earlier version of OpenShift V2.
+
 Container − They are the ones which are created after the image is deployed on a Kubernetes cluster node.
+
+Namespaces - A Kubernetes namespace provides a mechanism to scope resources in a cluster. In OpenShift Container Platform, a **Project** is a Kubernetes namespace with additional annotations
+* 1
+**  1
 
 Node − A node is a working machine in Kubernetes cluster, which is also known as minion for master. They are working units which can a physical, VM, or a cloud instance.
 
