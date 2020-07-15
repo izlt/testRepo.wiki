@@ -32,6 +32,7 @@ You can think of it as a packaging technology. Containers only have access to re
 2. **$ Docker build** just builds the Image ID. 
 3. To create the named Image by running **$ docker run**, turning the image into an container.
 4. To delete the container just named, just use **$ docker delete --CONTAINER NAME--**
+5. From: https://www.youtube.com/watch?v=hnxI-K10auY
 
 You can use the Docker CLI directly to build images, but OpenShift Container Platform also supplies builder images that assist with creating new images by adding your code or configuration to existing images.
 
