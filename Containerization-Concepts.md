@@ -28,6 +28,9 @@ A pod can have init containers in addition to application containers. Init conta
 
 You can think of it as a packaging technology. Containers only have access to resources defined in the image unless you give the container additional access when creating it. By deploying the same image in multiple containers across multiple hosts and load balancing between them, OpenShift Container Platform can provide redundancy and horizontal scaling for a service packaged into an image.
 
+For example of running Docker, creating a **Dockerfile** will specify the base image from Docker Hub and its commands. After running **$ docker build** for the Dockerfile file, it will create and remove its temporary container, and create again the container with its ID (12 letters with a  combination of numbers and letters). **$ Docker build** just builds the Image ID. 
+To create the named Image by running **$ docker run**, turning the image into an container.
+
 You can use the Docker CLI directly to build images, but OpenShift Container Platform also supplies builder images that assist with creating new images by adding your code or configuration to existing images.
 
 Because applications develop over time, a single image name can actually refer to many different versions of the "same" image. Each different image is referred to uniquely by its hash (a long hexadecimal number e.g. fd44297e2ddb050ec4f…​) which is usually shortened to 12 characters (e.g. fd44297e2ddb).
