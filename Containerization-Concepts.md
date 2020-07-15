@@ -35,6 +35,7 @@ From: https://www.youtube.com/watch?v=hnxI-K10auY
 3. To create the named Image by running **$ docker run --name (CONTAINER NAME)**, turning the image into an container.
 4. To delete the container just named, just use **$ docker delete (CONTAINER NAME)**
 5. To revisit the Dockerfile file, repeat the step 4, and 1-3.
+* PID 1 is first created after the docker container is run. Once PID 1 is terminated the whole Docker image is terminated. Once the command in the Dockerfile contains **$ top** command (to look at the processes,) PID 1 is cannot be terminated until doing **$ docker stop (Container Name)**
 
 You can use the Docker CLI directly to build images, but OpenShift Container Platform also supplies builder images that assist with creating new images by adding your code or configuration to existing images.
 
