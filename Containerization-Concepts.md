@@ -32,7 +32,3 @@ Because applications develop over time, a single image name can actually refer t
 
 ### Container Image Registries
 A container image registry is a service for storing and retrieving Docker-formatted container images. A registry contains a collection of one or more image repositories. Each image repository contains one or more tagged images. Docker provides its own registry, the Docker Hub, and you can also use private or third-party registries. Red Hat provides a registry at registry.redhat.io for subscribers. OpenShift Container Platform can also supply its own internal registry for managing custom container images.
-
-The relationship between containers, images, and registries is depicted in the following diagram:
-
-Docker Diagram
