@@ -1,5 +1,6 @@
 ***
 For Web Console, visit https://docs.openshift.com/container-platform/3.11/getting_started/developers_console.html
+For CLI, visit https://docs.openshift.com/container-platform/3.11/getting_started/developers_cli.html
 
 ***
 `oc login`
