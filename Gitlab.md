@@ -12,3 +12,5 @@ https://docs.gitlab.com/ee/ci/quick_start/
 
 `def install git`
 > Installs git on Fedora
+
+### Understanding the Git File System
