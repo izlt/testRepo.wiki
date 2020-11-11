@@ -3,6 +3,8 @@ https://linuxacademy.com/cp/coursescheduler/view/id/449641
 ## IAM: Users and Groups
 * Customer
 * > Responsible for Security in the cloud:
+* > > Customer Data
+* > > 
 ## IAM: Policies
 ## IAM: Roles
 ## IAM: Multi-Factor Authentication (MFA)
