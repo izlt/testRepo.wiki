@@ -4,6 +4,16 @@ https://linuxacademy.com/cp/coursescheduler/view/id/449641
 * Customer
 * > Responsible for Security in the cloud:
 * > > Customer Data
+* > > OS Patching on EC2
+* > > 
+* > > 
+* > > 
+* > > 
+* > > 
+* > > 
+* > > 
+* > > 
+* > > 
 * > > 
 ## IAM: Policies
 ## IAM: Roles
