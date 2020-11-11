@@ -1,6 +1,8 @@
 https://linuxacademy.com/cp/coursescheduler/view/id/449641
 # Security on AWS
 ## IAM: Users and Groups
+* Customer
+* > Responsible for Security in the cloud:
 ## IAM: Policies
 ## IAM: Roles
 ## IAM: Multi-Factor Authentication (MFA)
